@@ -1,5 +1,7 @@
 # Find It Offline v0.1
 
+[Open the live demo](https://abhishekvm93.github.io/find-it-offline/)
+
 Register one item from up to five reference photos. Find Now compares live camera frames or a photo against those references. Last Seen keeps the image, time, and room label from the most recent sighting you confirm.
 
 ## Run locally

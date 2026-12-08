@@ -8,8 +8,8 @@
 | Test | Four local tests passed, including the three original synthetic matcher tests and a new service worker test. Desktop Chrome opened a previously unvisited URL on the same origin after the local HTTP server stopped. The Chrome automation extension blocked picking the synthetic photo. Android live camera, Last Seen persistence on the phone, and lookalike performance are pending. |
 | Review | Retained the existing similarity threshold and user confirmation step. Similar-looking items can score above the threshold. |
 | Document | README covers setup, privacy, testing, and publishing. AGENTS.md documents repository guidance. |
-| Ship | Updated source package prepared. Public GitHub repository and hosted HTTPS demo require GitHub sign-in. |
-| Automate | GitHub Actions runs syntax and unit checks on pushes and pull requests. It packages six runtime files and deploys them from main after checks pass, once GitHub Pages is enabled. Hosted Actions verification is pending. |
+| Ship | Published the [public repository](https://github.com/AbhishekVM93/find-it-offline). The [HTTPS demo](https://abhishekvm93.github.io/find-it-offline/) opened and reported offline readiness in desktop Chrome. |
+| Automate | GitHub Actions tests pushes and pull requests and deploys the six runtime files from main after checks pass. The hosted test and Pages deployment jobs both passed on run 2. [Workflow runs](https://github.com/AbhishekVM93/find-it-offline/actions/workflows/test.yml) |
 
 ## Android acceptance test
 
