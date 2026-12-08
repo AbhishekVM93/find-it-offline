@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132825">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Find It Offline</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#132825;color:#f4f4e9;font:16px system-ui}main{max-width:680px;margin:auto;padding:24px}h1{font-size:clamp(2.4rem,8vw,4.2rem);letter-spacing:-.07em;margin:12px 0}p{line-height:1.5;color:#c8d8cd}section{background:#1d3732;padding:18px;border-radius:18px;margin:16px 0}button,input,label.upload{font:inherit;border-radius:10px;padding:11px;margin:4px 3px 4px 0}button,label.upload{border:0;background:#d2f694;color:#132825;cursor:pointer;font-weight:650}button:disabled{opacity:.44;cursor:default}input[type=text]{width:100%;background:#f4f4e9;border:0}label.upload{display:inline-block}label.upload:focus-within{outline:3px solid white}input[type=file]{position:absolute;width:1px;height:1px;opacity:0;padding:0}canvas,img{display:block;width:100%;height:auto;border-radius:12px}video{display:none}h2{margin:0 0 12px}#status{min-height:3em}#stage{background:#101f1c;min-height:120px}
+</style>
+<main>
+<h1>Find It Offline</h1>
+<p>Save a few views of one item. Search for it with your camera and keep the last sighting you confirm.</p>
+<p id="offline" role="status">Preparing offline access…</p>
+<section>
+<h2>1. Register your item</h2>
+<label for="name">Item name</label>
+<input id="name" type="text" maxlength="50" placeholder="Keys">
+<button id="camera">Start camera</button>
+<label class="upload">Open photo<input id="photo" type="file" accept="image/*"></label>
+<button id="save" disabled>Save center as reference</button>
+<button id="reset" disabled>Clear item and sighting</button>
+<p id="references"></p>
+</section>
+<section>
+<h2>2. Find now</h2>
+<video id="video" playsinline muted></video>
+<canvas id="stage" width="320" height="240" aria-label="Camera or photo with search overlay"></canvas>
+<p>For reference shots, center the item inside the white square. During a scan, move slowly and keep the item in view.</p>
+<button id="scan" disabled>Find now</button>
+<button id="confirm" disabled>Confirm sighting</button>
+<p id="status" role="status" aria-live="polite">Start your camera or open a photo.</p>
+</section>
+<section>
+<h2>3. Last seen</h2>
+<label for="room">Location for next sighting</label>
+<input id="room" type="text" maxlength="60" placeholder="Living room table">
+<p id="history">No confirmed sightings yet.</p>
+<img id="last" alt="Last confirmed view of your item" hidden>
+</section>
+</main>
+<script type="module" src="app.mjs"></script>
+</html>
